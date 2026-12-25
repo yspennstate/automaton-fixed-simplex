@@ -1,5 +1,7 @@
 # A tree automaton with infinitely many rogue fixed points
 
+Zenodo: [doi:10.5281/zenodo.24069900](https://doi.org/10.5281/zenodo.24069900) (all versions).
+
 Paper: *A tree automaton with infinitely many rogue fixed points under every supercritical offspring law*, by Yitzchak Shmalo.
 
 Johnson, Podder and Skerman (Random Structures & Algorithms 56 (2020); arXiv:1808.03019, Section 6) asked whether a tree automaton with finitely many, but at least three, states can have infinitely many fixed points of its automaton distributional map. Under binary branching an example is implicit in Rozikov and Zada's work on quadratic stochastic operators (arXiv:0712.3979, Theorem 2(iv)). This paper extends it to every supercritical offspring law.
